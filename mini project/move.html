@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moving Images</title>
+  <style>
+    body {
+      overflow: hidden;
+      margin: 0;
+      padding: 0;
+    }
+
+    .image-container {
+      display: relative;
+      transition: transform 1s ease-in-out;
+    }
+
+    .image {
+      width: 200px;
+      height: 150px;
+      margin: 0 20px;
+    }
+
+    /* Add more images as needed */
+    .image img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <div class="image-container">
+    <div class="image"><img src="https://info.ehl.edu/hubfs/Blog-EHL-Insights/Blog-Header-EHL-Insights/education%20transformation.jpeg" alt="Image 1"></div>
+    <div class="image"><img src="https://etinsights.et-edge.com/wp-content/uploads/2022/11/Education-Technology.jpg" alt="Image 2"></div>
+    <div class="image"><img src="digital education.webp" alt="Image 3"></div>
+    <!-- Add more image divs as needed -->
+  </div>
+
+  <script>
+    const imageContainer = document.querySelector('.image-container');
+
+    function moveImages() {
+      const firstImage = document.querySelector('.image');
+      imageContainer.appendChild(firstImage);
+    }
+
+    setInterval(moveImages, 2000); // Change 2000 to the desired time interval in milliseconds
+  </script>
+</body>
+</html>

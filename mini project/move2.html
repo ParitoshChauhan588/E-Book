@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Image Scroll</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-image: url(imsecImage.jpeg);
+            object-fit: cover;
+        }
+        
+        .image-container {
+            display: flex;
+            animation: scrollImages 40s linear infinite;
+        }
+        
+        @keyframes scrollImages {
+            0% {
+                transform: translateX(0);
+            }
+            33.33% {
+                transform: translateX(-100%);
+            }
+            66.66% {
+                transform: translateX(-200%);
+            }
+            100% {
+                transform: translateX(0);
+            }
+        }
+        
+        img {
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="imsecImage.jpeg" alt="Image 1">
+        <img src="digital education.webp" alt="Image 2">
+        <img src="insec2.jpg" alt="Image 3">
+    </div>
+</body>
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix.com</title>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        font-family: 'poppins',sans-serif;
+    }
+    body{
+        background-color: black;
+    }
+    .main{
+        background-image: url(assets/images/netflix11.jpg);
+        background-position: center center;
+        background-size: max(1200px,100vw);
+        background-repeat: no-repeat;
+        height: 70vh;
+        position: relative;
+    }
+    .main .box{
+        height: 70vh;
+        width: 100%;
+        opacity: 0.70;
+        position: absolute;
+        top: 0;
+        background-color: black;
+    }
+    nav{
+        max-width: 62vw;
+        margin: auto;
+        justify-content: space-between;
+        display: flex;
+        align-items: center;
+        height: 80px;
+        
+    }
+    nav h1{
+        display: flex;
+        text-align: center;
+        color: rgb(2, 2, 2);
+        width: 179px;
+        position: relative;
+        z-index: 10;
+        font-weight: bolder;
+    }
+    nav button{
+        position: relative;
+        z-index: 10;
+    }
+    .hero{
+        font-family: 'Martel Sans',sans-serif;
+        height: calc(100% - 80px);
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        flex-direction: column;
+        color: rgb(255, 255, 255);
+        position: relative;
+        gap: 23px;
+        padding: 0 30px;
+        opacity: 1.7;
+    }
+    .hero> :nth-child(1){
+        font-family:"poppins", sans-serif;
+        text-align: center;
+        font-weight: bolder;
+        font-size: 48px;
+    }
+    .hero> :nth-child(2){
+        text-align: center;
+     font-weight: bolder;
+     font-size: 26px;
+    }
+    .hero> :nth-child(3){
+        text-align: center;
+     font-weight: bolder;
+     font-size: 20px;
+    }
+    .separation{
+        height: 7px;
+        background-color: rgb(35, 34, 34);
+    }
+    .btn{
+        font-family: 'poppins',sans-serif;
+    padding: 6px 31px;
+    font-weight: 600;
+    font-size: large;
+    font-size: 24px;
+    background-color: white;
+    color: black;
+    border-radius: 11px;
+    border: 2px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+    
+    .btn-red{
+    background-color: red;
+    color: white;
+    padding: 10px 45px;
+        font-size: 30px;
+        border-radius: 10px;
+    }
+    .btn-red-sm{
+        background-color: orange;
+        color: black;
+    }
+    .main input{
+        color: rgb(3, 3, 3);
+        padding: 16px 14px 12px 22px;
+        font-size: 24px;
+        border-radius: 10px;
+        background-color:white;
+        
+    }
+    .hero-buttons{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+    /* **********************************first********************************** */
+    .first{
+        display: flex;
+        justify-content: center;
+        max-width: 70vw;
+        margin: auto;
+        color: white;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+    }
+    @media screen and (max-width:1300px){
+        .first{
+            flex-wrap: wrap;
+        }
+    }
+    
+    .secImg1{
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        width: 30vw;
+        padding: 29px 0px 62px 468px;
+    }
+    
+    section.first > div{
+        display: flex;
+        flex-direction: column;
+        gap: 23px;
+       
+    }
+    section.first > div :nth-child(1){
+        font-size: 43px;
+        font-weight: bolder;
+    }
+    section.first > div :nth-child(2){
+        font-size: 20px;
+        font-weight: bolder;
+    }
+    /* second */
+    /* **********************************first********************************** */
+    .first-second{
+        display: flex;
+        justify-content: center;
+        max-width: 70vw;
+        margin: auto;
+        color: white;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .secImg2{
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        width: 30vw;
+        padding: 24px 352px 55px 0px
+    }
+    section.first-second > div{
+        display: flex;
+        flex-direction: column;
+        gap: 23px;
+    }
+    section.first-second > div :nth-child(1){
+        font-size: 57px;
+        font-weight: bolder;
+    }
+    section.first-second > div :nth-child(2){
+        font-size: 22px;
+        font-weight: bolder;
+    }
+    /* third section */
+    .first-third{
+        display: flex;
+        justify-content: center;
+        max-width: 70vw;
+        margin: auto;
+        color: white;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .secImg3{
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        width: 30vw;
+        padding: 29px 0px 62px 468px
+    }
+    
+    section.first-third > div{
+        display: flex;
+        flex-direction: column;
+        gap: 23px;
+    }
+    section.first-third > div :nth-child(1){
+        font-size: 44px;
+        font-weight: bolder;
+    }
+    section.first-third > div :nth-child(2){
+        font-size: 22px;
+        font-weight: bolder;
+    }
+    
+    /* fourth section */
+    .first-fourth{
+        display: flex;
+        justify-content: center;
+        max-width: 70vw;
+        margin: auto;
+        color: white;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .secImg4{
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        width: 30vw;
+        padding: 24px 352px 55px 0px
+    }
+    section.first-fourth > div{
+        display: flex;
+        flex-direction: column;
+        gap: 23px;
+    }
+    section.first-fourth > div :nth-child(1){
+        font-size: 57px;
+        font-weight: bolder;
+    }
+    section.first-fourth > div :nth-child(2){
+        font-size: 24px;
+        font-weight: bolder;
+    }
+    .faq h2{
+        padding: 34px;
+        text-align: center;
+    }
+    .faq{
+        background-color: black;
+        font-size: 24px;
+        color: white;
+        padding: 24px;
+    
+    }
+    .faqbox:hover{
+        background-color: rgb(47, 40, 40);
+    }
+    .faqbox{
+        transition: all 2s ease-out;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        background-color: gray;
+        padding: 34px;
+        max-width:56vw;
+        margin: 34px auto;
+        cursor: pointer;
+    
+    }
+    /* // Important tag
+    .faqbox svg{
+        filter: invert(0);
+    }
+     */
+    
+     .last{
+        text-align: center;
+        justify-content: center;
+        font-family:cursive;
+        padding: 12px 64px;
+        
+    }
+    .in > input{
+        margin:16px;
+        font-size: xx-large;
+        padding: 12px 4px;
+        border-radius: 13px;
+        color: white;
+        background: transparent;
+    }
+    .new{
+         cursor: pointer;
+        background-color: red;
+        padding: 12px 64px;
+        font-size: xx-large;
+        font-weight: 600;
+        border-radius: 17px;
+     }
+     footer{
+        color: white;
+          max-width: 60vw;
+        margin: auto;
+        padding: 34px;
+        gap: 14px;
+     }
+     footer .questions{
+       padding: 34px 0;
+      font-size: 34px;
+    }
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        color: white;
+    }
+    @media screen and (max-width:1300px){
+        .footer{
+            display: grid;
+            grid-template-columns: 1fr 1fr ;
+            color: white;
+            gap: 23px;
+        }
+    }
+    .footer a{
+        color: white;
+        font-size: 25px;
+    }
+    .footer-item{
+    display: flex;
+    flex-direction: column;
+    gap:23px;
+    
+    }
+    
+</style>
+</head>
+<body>
+   <div class="main">
+    <nav>
+        <span><h1>WLECOME TO IMSEC</h1></span>
+        <div>
+            <button class="btn">English</button>
+            <button class="btn btn-red-sm">Sign In</button>
+        </div>
+    </nav>
+    <div class="box">
+        <img src="imsecImage.jpeg" alt="">
+    </div>
+    <div class="hero">
+        <span>Enjoy And Learn Digitally</span>
+        <span> With IMSEC</span>
+        <span>Ready to Study? Enter your email to built your career with us.</span>
+      
+        <div class="hero-buttons">
+            <input class="place" type="text" placeholder="Email Address">
+            <button class="btn btn-red"><a href="miniproject.html">Get Started &gt;</a></button>
+        </div>
+    </div>
+   
+  
+  <!-- third section -->
+  <div class="separation">
+  </div>
+   </div>
+   <section class="first-third">
+     <div>
+        <span>Watch everywhere</span>
+        <span>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</span>
+        </div>
+        <div class="secImg3">
+     <!-- <iframe src="https://www.youtube.com/embed/N7oy9P4H8iI" frameborder="0"
+     height="400px" width="400px" ></iframe> -->
+        
+     </div>
+   </section>
+  <!-- Fourth section -->
+  <div class="separation"></div>
+  <section class="first-fourth"> 
+    <div class="secImg4">
+    <!-- <iframe src="https://www.youtube.com/embed/6fKphXvCUDg" frameborder="0"
+    height="400px" width="400px" ></iframe> -->
+       
+    </div>
+    <div>
+       <span>Download your shows to watch offline</span>
+       <span>Save your favourites easily and always have something to watch.</span>
+       </div>
+        </section>
+</body>
+<div class="separation"></div>
+
+<section class="faq">
+   <h2>Frequently Asked Questions</h2>
+   <div class="faqbox">
+    <span>Why Digital Education is important?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+      <path d="M12 4V20M20 12H4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+   </div>
+   <div class="faqbox">
+    <span>How much does is required in ?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+      <path d="M12 4V20M20 12H4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+   </div>
+   <div class="faqbox">
+    <span>Where can I watch?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+      <path d="M12 4V20M20 12H4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+   </div>
+   <div class="faqbox">
+    <span>How do I cancel?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+      <path d="M12 4V20M20 12H4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+   </div>
+   <div class="faqbox">
+    <span>What can I watch on IMSEC?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+      <path d="M12 4V20M20 12H4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+   </div>
+   <div class="faqbox">
+    <span>Is IMSEC good for You?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+      <path d="M12 4V20M20 12H4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+   </div>
+
+   <div class="last">
+      <span>Ready to watch?Enter your email to create or restart your membership.</span>
+      
+
+      <div class="in">
+            <input type="text" placeholder="email address">
+         <button class="new">
+           Get Started &gt;
+         </button>
+      
+       </div> 
+</div>
+</section>
+<div class="separation"></div>
+<footer>
+   <div class="questions">Questiions?Call 000-800-919-1694</div>
+   <div class="footer">
+   <div class="footer-item">
+      <a href="faq">FAQ</a>
+      <a href="faq">Investor Relation</a>
+      <a href="faq">FAQ</a>
+      <a href="faq">FAQ</a>
+      <a href="faq">FAQ</a>
+   </div>
+   <div class="footer-item">
+      <a href="faq">FAQ</a>
+      <a href="faq">Investor Relation</a>
+      <a href="faq">FAQ</a>
+      <a href="faq">FAQ</a>
+      <a href="faq">FAQ</a>
+   </div>
+   <div class="footer-item">
+      <a href="faq">FAQ</a>
+      <a href="faq">Investor Relation</a>
+      <a href="faq">FAQ</a>
+      <a href="faq">FAQ</a>
+      <a href="faq">FAQ</a>
+   </div>
+   <div class="footer-item">
+      <a href="faq">FAQ</a>
+      <a href="faq">Investor Relation</a>
+      <a href="faq">FAQ</a>
+      <a href="faq">FAQ</a>
+      <a href="faq">FAQ</a>
+   </div>
+</div>
+</footer>
+</html>
